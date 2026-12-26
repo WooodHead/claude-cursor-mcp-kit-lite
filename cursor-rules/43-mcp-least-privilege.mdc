@@ -1,0 +1,11 @@
+---
+description: "Build MCP servers read-only by default with explicit tool scopes"
+globs: "**/mcp/**/*.{ts,py}"
+alwaysApply: false
+---
+
+# Build MCP servers read-only by default with explicit tool scopes
+
+- Default generated or custom MCP servers to GET/read-only tools; put write/delete tools behind an explicit opt-in flag.
+- Validate all tool arguments with strict types/Zod schemas and URL-encode path parameters before HTTP calls.
+- Read API tokens from environment variables at runtime — never embed tokens inside client config files committed to Git.

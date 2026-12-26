@@ -1,0 +1,11 @@
+---
+description: "Check table indexes and leftmost-prefix rules before writing SQL"
+globs: "**/*.{sql,ts,py,go}"
+alwaysApply: true
+---
+
+# Check table indexes and leftmost-prefix rules before writing SQL
+
+- Inspect existing table indexes before writing or modifying `WHERE`, `JOIN`, `ORDER BY`, `GROUP BY`, or pagination clauses.
+- Order composite index columns as equality filters first, then range filters or `ORDER BY` sort columns.
+- Verify hot queries with `EXPLAIN` or `EXPLAIN QUERY PLAN` to confirm index usage and catch full-table scans.

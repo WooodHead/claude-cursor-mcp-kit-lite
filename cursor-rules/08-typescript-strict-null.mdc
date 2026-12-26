@@ -1,0 +1,11 @@
+---
+description: "Respect strict TypeScript nullability without unsafe casts"
+globs: "**/*.{ts,tsx}"
+alwaysApply: true
+---
+
+# Respect strict TypeScript nullability without unsafe casts
+
+- Do not silence compiler checks with `as any`, `@ts-ignore`, or broad non-null `!` assertions unless immediately justified.
+- Use `unknown` at untrusted boundaries (JSON parsing, catch blocks) and narrow with Zod or type guards.
+- Handle `undefined` array lookups cleanly when `noUncheckedIndexedAccess` is enabled.

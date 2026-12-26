@@ -1,0 +1,80 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Sample Petstore Orders API",
+    "version": "1.2.0",
+    "description": "Reference OpenAPI 3.1 fixture for verifying the Python and TypeScript MCP converters."
+  },
+  "servers": [
+    { "url": "https://api.example-petstore.dev/v1" }
+  ],
+  "components": {
+    "parameters": {
+      "TenantHeader": {
+        "name": "X-Tenant-Id",
+        "in": "header",
+        "required": false,
+        "schema": { "type": "string" },
+        "description": "Optional workspace identifier."
+      }
+    }
+  },
+  "paths": {
+    "/pets": {
+      "get": {
+        "operationId": "listPets",
+        "summary": "List pets available in inventory.",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "integer" },
+            "description": "Maximum number of records (1-100)."
+          },
+          { "$ref": "#/components/parameters/TenantHeader" }
+        ]
+      },
+      "post": {
+        "operationId": "createPet",
+        "summary": "Create a new pet record.",
+        "requestBody": {
+          "required": true,
+          "description": "Pet attributes payload.",
+          "content": {
+            "application/json": {
+              "schema": { "type": "object" }
+            }
+          }
+        }
+      }
+    },
+    "/pets/{petId}": {
+      "get": {
+        "operationId": "getPetById",
+        "summary": "Retrieve one pet by ID.",
+        "parameters": [
+          {
+            "name": "petId",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" },
+            "description": "Unique pet identifier."
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "deletePet",
+        "summary": "Delete a pet record by ID.",
+        "parameters": [
+          {
+            "name": "petId",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ]
+      }
+    }
+  }
+}

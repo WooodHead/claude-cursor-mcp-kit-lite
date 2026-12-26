@@ -1,0 +1,11 @@
+---
+description: "Await Next.js 15 async route params, searchParams, cookies, and headers"
+globs: "**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Await Next.js 15 async route params, searchParams, cookies, and headers
+
+- In Next.js 15, `params`, `searchParams`, `cookies()`, and `headers()` are async Promises — always `await` them before accessing properties.
+- Type page props explicitly as `{ params: Promise<{ slug: string }> }` rather than synchronous objects.
+- Keep `generateMetadata` async and `await params` identically to the page component.
