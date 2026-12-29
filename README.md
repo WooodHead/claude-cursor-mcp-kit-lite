@@ -12,18 +12,13 @@ Free MIT-licensed starter sample extracted from the **Claude Code, Cursor & MCP 
 python3 -m unittest openapi-to-mcp-lite/tests/test_lite.py -v
 ```
 
-## Lite vs. Complete 2026 Production Kit
+## Live Remote MCP Server & Web Audit Desk
 
-| Component | Free MIT Lite (this repo) | Full Production Kit ($21.75 launch) |
-| --- | :---: | :---: |
-| `CLAUDE.md` stack blueprints | 3 | **24** |
-| Scoped Cursor `.mdc` rules | 5 | **55** |
-| OpenAPI → MCP CLI | Python GET-only | **Python + TypeScript (full + `--read-only`)** |
-| 5-Client MCP configs + token CSV | — | **8 files** (Claude Desktop/Code, Cursor, VS Code, Codex) |
-| Production release & rollback checklists | — | **15 checklists** |
-| Offline searchable HTML browser | — | **Included** (instant search + 1-click copy) |
-| Commercial license & instant ZIP | MIT sample | **Personal & team commercial license** |
+Run live SPF/DMARC, technical SEO, and Shopify CRO checks in Claude Code or Cursor with zero local setup:
 
-**[Get the complete 110-file ZIP ($29 → $21.75 with code `WELCOME25` auto-applied)](https://windseed.app/claude-mcp-kit)**
+- **Free Remote MCP Server (no API key)**: https://mcp.windtask.com/ (`https://mcp.windtask.com/mcp`)
+- **Automated SaaS Audit & Teardown Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=claude_cursor_mcp_kit_lite
 
-No account signup required · Instant Dodo Payments ZIP download · 14-day refund guarantee.
+## License
+
+MIT
