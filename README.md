@@ -18,6 +18,8 @@ Run live SPF/DMARC, technical SEO, and Shopify CRO checks in Claude Code or Curs
 
 - **Free Remote MCP Server (no API key)**: https://mcp.windtask.com/ (`https://mcp.windtask.com/mcp`)
 - **Automated SaaS Audit & Teardown Desk (TeardownDesk)**: https://audit.windtask.com/?utm_source=github&utm_medium=readme&utm_campaign=claude_cursor_mcp_kit_lite
+- **MarketScope Remote MCP (Glama Grade A, live SaaS pricing, App Store, Google Play & Chrome Web Store data — 10 free calls/day, optional Pro key)**: https://marketscope.windseed.app/?utm_source=github&utm_medium=readme&utm_campaign=claude_cursor_mcp_kit_lite
+- **Bulk Apify Store Scrapers (pay-per-event datasets & APIs)**: https://apify.com/windseed
 
 ## License
 
